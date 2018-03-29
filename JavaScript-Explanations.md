@@ -1,5 +1,14 @@
 * [win](https://stackoverflow.com/questions/10277128/what-is-the-purpose-of-win-in-javascript)
 * [document](https://developer.mozilla.org/en-US/docs/Web/API/Document)
   * [.querySelector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
-* [encodeURIComponent](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent
-)
+  * [.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)
+* [encodeURIComponent](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent)
+* JSON
+  * [.stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
+* [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node)
+  * [.appendChild](https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild)
+* Object
+  * .prototype
+    * [.hasOwnProperty](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty)
+* EventTarget
+  * [.addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
